@@ -1,0 +1,1 @@
+Le `/ban` c'ets cool
